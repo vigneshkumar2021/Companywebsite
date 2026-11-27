@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Contact ZenvY — Get in touch to start your project, enroll in a course, or ask us anything." />
+    <title>Contact — ZenvY</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <img src="./zenvy.png" alt="ZenvY Logo">
+                <span>ZenvY</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="courses.html" class="nav-link">Courses</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link nav-cta">Get Started <i class="fas fa-arrow-right"></i></a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <span class="section-tag">Let's Connect</span>
+            <h1>Get in <span class="gradient-text">Touch</span></h1>
+            <p>
+                Ready to transform your business or enroll in a course? We're here to help.
+                Drop us a message and we'll get back within 24 hours.
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact-section">
+        <div class="contact-layout">
+
+            <!-- Left: Info -->
+            <div class="contact-info reveal">
+                <h2>Let's Start Your Project</h2>
+                <p>
+                    Whether you have a project in mind, want to enroll in a course, or just want to say hello —
+                    we'd love to hear from you.
+                </p>
+
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>Email Us</h4>
+                            <a href="mailto:zenvysolution@gmail.com">zenvysolution@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>Call Us</h4>
+                            <a href="tel:+919952355162">+91 9952355162</a>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>Our Location</h4>
+                            <p>Rajapalayam, Tamil Nadu 626111, India</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>Response Time</h4>
+                            <p>Within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-socials">
+                    <a href="#" class="contact-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="contact-social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="contact-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="contact-social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Right: Form -->
+            <div class="contact-form-wrapper reveal">
+                <h3>Send Us a Message</h3>
+                <p>Fill in the form below and we'll get back to you as soon as possible.</p>
+
+                <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="name@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 9361888174" />
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company / Course Name</label>
+                            <input type="text" id="company" name="company" placeholder="Your company or course" />
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Project / Course Details *</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your project or course you're interested in..." required></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <p class="form-note">
+                        <i class="fas fa-lock"></i>
+                        Your information is secure and will never be shared.
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>ZenvY</h3>
+                <p>Transforming businesses through innovative technology solutions. Your trusted partner for digital excellence.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul class="footer-links">
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">Mobile Apps</a></li>
+                    <li><a href="services.html">Cloud Solutions</a></li>
+                    <li><a href="services.html">Digital Marketing</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:zenvysolution@gmail.com">zenvysolution@gmail.com</a></li>
+                    <li><a href="tel:+919952355162">+91 9952355162</a></li>
+                    <li>Rajapalayam, 626111</li>
+                    <li>Tamil Nadu, India</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ZenvY. All rights reserved. Built with passion and innovation.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/global.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+
+</html>
