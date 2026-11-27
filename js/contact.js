@@ -55,13 +55,14 @@ function handleSubmit(e) {
     submitBtn.disabled = true;
     submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
 
+    const phoneEl = document.getElementById('phone');
     const templateParams = {
         from_name:       document.getElementById('name').value.trim(),
         from_email:      document.getElementById('email').value.trim(),
-        phone:           document.getElementById('phone').value.trim() || 'Not provided',
+        phone:           phoneEl ? phoneEl.value.trim() : 'Not provided',
         company:         document.getElementById('company').value.trim() || 'Not provided',
         message:         document.getElementById('message').value.trim(),
-        to_name:         'ZenvY Team',
+        to_name:         'Zenvy Solutions Team',
         submission_date: new Date().toLocaleString('en-IN', {
             year: 'numeric', month: 'long', day: 'numeric',
             hour: '2-digit', minute: '2-digit'
@@ -77,7 +78,7 @@ function handleSubmit(e) {
         })
         .catch((error) => {
             console.error('EmailJS error:', error);
-            showAlert('error', 'Oops! Something went wrong', 'Please try again or email us at zenvysolution@gmail.com');
+            showAlert('error', 'Oops! Something went wrong', 'Please try again or email us at hrzenvy@gmail.com');
             submitBtn.disabled = false;
             submitBtn.innerHTML = originalHTML;
         });
