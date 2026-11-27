@@ -22,7 +22,7 @@ handleNavbarScroll(); // run on load
 // ========== ACTIVE NAV LINK HIGHLIGHT ==========
 (function setActiveNavLink() {
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinks = document.querySelectorAll('.nav-link:not(.nav-cta)');
+    const navLinks = document.querySelectorAll('.nav-link:not(.nav-cta):not(.nav-btn-pill)');
 
     navLinks.forEach(link => {
         const href = link.getAttribute('href');
@@ -34,18 +34,17 @@ handleNavbarScroll(); // run on load
 
 // ========== MOBILE MENU TOGGLE ==========
 if (mobileToggle && navMenu) {
-    mobileToggle.addEventListener('click', () => {
+    mobileToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
         const isOpen = navMenu.classList.toggle('active');
         mobileToggle.classList.toggle('active', isOpen);
-        document.body.style.overflow = isOpen ? 'hidden' : '';
     });
 
-    // Close on nav link click
-    navMenu.querySelectorAll('.nav-link').forEach(link => {
+    // Close on nav link or cta button click
+    navMenu.querySelectorAll('.nav-link, .nav-btn-pill').forEach(link => {
         link.addEventListener('click', () => {
             navMenu.classList.remove('active');
             mobileToggle.classList.remove('active');
-            document.body.style.overflow = '';
         });
     });
 
@@ -54,7 +53,6 @@ if (mobileToggle && navMenu) {
         if (!navbar.contains(e.target) && navMenu.classList.contains('active')) {
             navMenu.classList.remove('active');
             mobileToggle.classList.remove('active');
-            document.body.style.overflow = '';
         }
     });
 }
