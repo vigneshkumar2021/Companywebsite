@@ -46,12 +46,12 @@
     padding: 1.25rem;
     background: var(--white);
     border: 1px solid var(--border);
-    border-radius: 16px;
+    border-radius: 14px;
     transition: all 0.3s ease;
 }
 
 .info-card:hover {
-    border-color: rgba(79, 70, 229, 0.2);
+    border-color: rgba(29, 78, 216, 0.25);
     box-shadow: var(--shadow-md);
     transform: translateX(4px);
 }
@@ -60,8 +60,8 @@
     width: 46px;
     height: 46px;
     min-width: 46px;
-    border-radius: 12px;
-    background: rgba(79, 70, 229, 0.08);
+    border-radius: 10px;
+    background: rgba(29, 78, 216, 0.08);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -126,7 +126,7 @@
 .contact-form-wrapper {
     background: var(--white);
     border: 1px solid var(--border);
-    border-radius: 24px;
+    border-radius: 16px;
     padding: 3rem;
     box-shadow: var(--shadow-md);
 }
@@ -184,7 +184,11 @@
     background: var(--bg);
     transition: all 0.25s ease;
     outline: none;
-    appearance: none;
+}
+
+.form-group select {
+    width: 100%;
+    cursor: pointer;
 }
 
 .form-group input::placeholder,
@@ -197,7 +201,7 @@
 .form-group select:focus {
     border-color: var(--primary);
     background: var(--white);
-    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.08);
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.1);
 }
 
 .form-group textarea {
@@ -212,7 +216,7 @@
     background: var(--gradient-primary);
     color: var(--white);
     border: none;
-    border-radius: 12px;
+    border-radius: 10px;
     font-size: 1rem;
     font-weight: 700;
     cursor: pointer;
@@ -228,7 +232,7 @@
 
 .submit-btn:hover:not(:disabled) {
     transform: translateY(-2px);
-    box-shadow: 0 12px 32px rgba(79, 70, 229, 0.35);
+    box-shadow: 0 12px 32px rgba(29, 78, 216, 0.32);
 }
 
 .submit-btn:disabled {

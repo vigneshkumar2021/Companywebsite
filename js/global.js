@@ -55,6 +55,14 @@ if (mobileToggle && navMenu) {
             mobileToggle.classList.remove('active');
         }
     });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+            navMenu.classList.remove('active');
+            mobileToggle.classList.remove('active');
+        }
+    });
 }
 
 // ========== SCROLL REVEAL ==========

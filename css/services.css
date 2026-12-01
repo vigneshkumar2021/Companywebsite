@@ -1,10 +1,10 @@
 /* =========================================
-   ZENVY — SERVICES PAGE STYLES
+   ZENVY SOLUTIONS — SERVICES PAGE STYLES
    ========================================= */
 
 /* ========== SERVICES SECTION ========== */
 .services-section {
-    padding: 6rem 2rem;
+    padding: 5.5rem 2rem;
     background: var(--white);
 }
 
@@ -19,13 +19,14 @@
 .service-card {
     background: var(--white);
     border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 2.5rem;
+    border-radius: 14px;
+    padding: 2.25rem;
     position: relative;
     overflow: hidden;
-    transition: all 0.4s ease;
+    transition: all 0.3s ease;
     display: flex;
     flex-direction: column;
+    box-shadow: var(--shadow-sm);
 }
 
 .service-card::before {
@@ -36,8 +37,7 @@
     width: 4px;
     height: 0;
     background: var(--gradient-primary);
-    border-radius: 0 0 4px 0;
-    transition: height 0.4s ease;
+    transition: height 0.35s ease;
 }
 
 .service-card:hover::before {
@@ -45,29 +45,29 @@
 }
 
 .service-card:hover {
-    transform: translateY(-8px);
-    box-shadow: var(--shadow-xl);
-    border-color: rgba(79, 70, 229, 0.15);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(29, 78, 216, 0.25);
 }
 
 .service-icon {
-    width: 64px;
-    height: 64px;
-    border-radius: 16px;
-    background: rgba(79, 70, 229, 0.08);
+    width: 58px;
+    height: 58px;
+    border-radius: 12px;
+    background: rgba(29, 78, 216, 0.08);
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 1.5rem;
-    transition: all 0.4s ease;
+    margin-bottom: 1.4rem;
+    transition: all 0.3s ease;
 }
 
 .service-card:hover .service-icon {
-    background: var(--gradient-primary);
+    background: var(--navy);
 }
 
 .service-icon i {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     color: var(--primary);
     transition: color 0.3s ease;
 }
@@ -77,55 +77,135 @@
 }
 
 .service-card h3 {
-    font-size: 1.3rem;
-    color: var(--dark);
-    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+    color: var(--navy);
+    margin-bottom: 0.7rem;
 }
 
 .service-card p {
     color: var(--body-text);
     line-height: 1.75;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.4rem;
     flex: 1;
-    font-size: 0.95rem;
+    font-size: 0.94rem;
 }
 
 .service-card-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 1.5rem;
+    gap: 0.45rem;
+    margin-bottom: 1.4rem;
 }
 
 .tag {
-    background: var(--bg);
-    color: var(--body-text);
-    padding: 0.3rem 0.75rem;
-    border-radius: 50px;
-    font-size: 0.75rem;
-    font-weight: 500;
+    background: var(--light);
+    color: var(--dark-light);
+    padding: 0.28rem 0.7rem;
+    border-radius: 6px;
+    font-size: 0.76rem;
+    font-weight: 600;
     border: 1px solid var(--border);
 }
 
 .service-link {
     color: var(--primary);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 0.9rem;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    transition: gap 0.3s ease;
+    transition: gap 0.25s ease;
     margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
 }
 
 .service-link:hover {
-    gap: 1rem;
+    gap: 0.85rem;
+}
+
+/* ========== ENGAGEMENT MODELS ========== */
+.engagement-section {
+    padding: 5.5rem 2rem;
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.engagement-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.engagement-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 2.25rem;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.engagement-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.engagement-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: var(--navy);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    margin-bottom: 1.25rem;
+}
+
+.engagement-card h3 {
+    font-size: 1.18rem;
+    color: var(--navy);
+    margin-bottom: 0.65rem;
+}
+
+.engagement-card p {
+    font-size: 0.92rem;
+    color: var(--body-text);
+    line-height: 1.7;
+    margin-bottom: 1.25rem;
+}
+
+.engagement-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.engagement-card li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.engagement-card li i {
+    color: var(--accent);
+    font-size: 0.72rem;
 }
 
 /* ========== WHY CHOOSE US ========== */
 .why-us {
-    padding: 6rem 2rem;
-    background: var(--bg);
+    padding: 5.5rem 2rem;
+    background: var(--white);
 }
 
 .why-us-grid {
@@ -133,33 +213,35 @@
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 5rem;
+    gap: 4.5rem;
     align-items: center;
 }
 
 .why-us-image {
     position: relative;
-    border-radius: 24px;
+    border-radius: 16px;
     overflow: hidden;
     box-shadow: var(--shadow-xl);
+    border: 1px solid var(--border);
 }
 
 .why-us-image img {
     width: 100%;
-    height: 480px;
+    height: 460px;
     object-fit: cover;
 }
 
 .why-us-badge {
     position: absolute;
-    bottom: 2rem;
-    right: 2rem;
-    background: var(--gradient-primary);
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background: var(--navy);
     color: var(--white);
-    padding: 1.25rem 1.75rem;
-    border-radius: 16px;
+    padding: 1.2rem 1.6rem;
+    border-radius: 12px;
     text-align: center;
     box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .why-us-badge .badge-num {
@@ -168,6 +250,7 @@
     font-weight: 800;
     line-height: 1;
     display: block;
+    color: #60a5fa;
 }
 
 .why-us-badge .badge-label {
@@ -176,29 +259,29 @@
 }
 
 .why-us-content h2 {
-    font-size: 2.4rem;
-    color: var(--dark);
+    font-size: 2.3rem;
+    color: var(--navy);
     margin-bottom: 1rem;
     line-height: 1.25;
 }
 
 .why-us-content > p {
     color: var(--body-text);
-    font-size: 1.05rem;
+    font-size: 1.02rem;
     line-height: 1.8;
     margin-bottom: 2rem;
 }
 
 .feature-list {
     list-style: none;
-    margin-bottom: 2.5rem;
+    margin-bottom: 2.25rem;
 }
 
 .feature-list li {
     display: flex;
     align-items: flex-start;
     gap: 1rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.1rem;
     color: var(--dark);
     font-size: 0.95rem;
     line-height: 1.6;
@@ -209,7 +292,7 @@
     height: 28px;
     min-width: 28px;
     border-radius: 8px;
-    background: rgba(79, 70, 229, 0.1);
+    background: rgba(29, 78, 216, 0.1);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -223,7 +306,8 @@
 
 /* ========== RESPONSIVE ========== */
 @media (max-width: 1024px) {
-    .services-grid {
+    .services-grid,
+    .engagement-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -240,14 +324,13 @@
 }
 
 @media (max-width: 640px) {
-    .services-grid {
+    .services-grid,
+    .engagement-grid {
         grid-template-columns: 1fr;
     }
 
-    .services-section {
-        padding: 4rem 1.5rem;
-    }
-
+    .services-section,
+    .engagement-section,
     .why-us {
         padding: 4rem 1.5rem;
     }

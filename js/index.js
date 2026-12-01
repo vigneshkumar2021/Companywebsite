@@ -1,48 +1,28 @@
 /* =========================================
-   ZENVY — INDEX PAGE JS
-   Hero animations and interactions
+   ZENVY SOLUTIONS — INDEX PAGE JS
+   Interactive Project Category Filters
    ========================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
+    const filterButtons = document.querySelectorAll('.projects-filter-bar .filter-btn');
+    const projectCards = document.querySelectorAll('.projects-grid .project-card');
 
-    // ========== HERO BUTTON RIPPLE ==========
-    document.querySelectorAll('.hero-buttons .btn').forEach(btn => {
-        btn.addEventListener('click', function (e) {
-            const ripple = document.createElement('span');
-            ripple.style.cssText = `
-                position: absolute;
-                border-radius: 50%;
-                background: rgba(255,255,255,0.3);
-                transform: scale(0);
-                animation: ripple 0.6s linear;
-                pointer-events: none;
-                width: 100px;
-                height: 100px;
-                left: ${e.offsetX - 50}px;
-                top: ${e.offsetY - 50}px;
-            `;
-            this.style.position = 'relative';
-            this.style.overflow = 'hidden';
-            this.appendChild(ripple);
-            setTimeout(() => ripple.remove(), 600);
-        });
-    });
+    if (!filterButtons.length || !projectCards.length) return;
 
-    // ========== FLOATING CARDS PARALLAX (subtle) ==========
-    const floatingCards = document.querySelectorAll('.floating-card');
-    if (floatingCards.length) {
-        document.addEventListener('mousemove', (e) => {
-            const { clientX, clientY } = e;
-            const cx = window.innerWidth / 2;
-            const cy = window.innerHeight / 2;
-            const dx = (clientX - cx) / cx;
-            const dy = (clientY - cy) / cy;
+    filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const filter = btn.dataset.filter;
 
-            floatingCards.forEach((card, i) => {
-                const factor = i === 0 ? 8 : 12;
-                card.style.transform = `translate(${dx * factor}px, ${dy * factor}px)`;
+            filterButtons.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            projectCards.forEach((card) => {
+                const match = filter === 'all' || card.dataset.category === filter;
+                card.classList.toggle('hidden-card', !match);
+                if (match) {
+                    card.classList.add('visible');
+                }
             });
         });
-    }
-
+    });
 });

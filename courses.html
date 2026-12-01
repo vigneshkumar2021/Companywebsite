@@ -55,30 +55,69 @@
     <!-- ========== PAGE HEADER ========== -->
     <section class="page-header">
         <div class="page-header-content">
-            <span class="section-tag">Expert Training</span>
-            <h1>Learn &amp; Grow with <span class="gradient-text">ZenvY</span></h1>
+            <span class="section-tag">ZenvY Training Institute</span>
+            <h1>Career-Focused <span class="gradient-text">Tech Courses</span></h1>
             <p>
-                Enhance your skills with our industry-expert designed courses. From beginner to advanced,
-                we have the perfect course for your career goals.
+                Industry-aligned training tracks taught by active engineers—with real project work, mentorship, and internship pathways.
             </p>
+        </div>
+    </section>
+
+    <!-- ========== INSTITUTE HIGHLIGHTS ========== -->
+    <section class="institute-highlights">
+        <div class="highlights-grid">
+            <div class="highlight-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <div>
+                    <strong>Active Tech Mentors</strong>
+                    <span>Learn from practicing engineers</span>
+                </div>
+            </div>
+            <div class="highlight-item">
+                <i class="fas fa-laptop-code"></i>
+                <div>
+                    <strong>Production-Style Projects</strong>
+                    <span>Build real GitHub portfolio apps</span>
+                </div>
+            </div>
+            <div class="highlight-item">
+                <i class="fas fa-briefcase"></i>
+                <div>
+                    <strong>Internship Pathway</strong>
+                    <span>Eligible performers enter live projects</span>
+                </div>
+            </div>
+            <div class="highlight-item">
+                <i class="fas fa-certificate"></i>
+                <div>
+                    <strong>Verified Certification</strong>
+                    <span>Career &amp; interview preparation</span>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- ========== COURSES GRID ========== -->
     <section class="courses-section">
         <div class="section-header reveal">
-            <span class="section-tag">Our Courses</span>
-            <h2 class="section-title">Pick Your Learning Path</h2>
+            <span class="section-tag">Training Programs</span>
+            <h2 class="section-title">Choose Your Specialization</h2>
             <p class="section-description">
-                Industry-aligned courses with real-world projects, mentorship, and placement support
-                to launch your tech career.
+                Structured curriculum from fundamentals to deployment—designed for college students, freshers, and career switchers.
             </p>
+        </div>
+
+        <div class="courses-filter-bar reveal" role="tablist" aria-label="Filter courses by track">
+            <button type="button" class="filter-btn active" data-filter="all">All Courses</button>
+            <button type="button" class="filter-btn" data-filter="web">Web &amp; Full Stack</button>
+            <button type="button" class="filter-btn" data-filter="mobile-cloud">Mobile &amp; Cloud</button>
+            <button type="button" class="filter-btn" data-filter="security-marketing">Security &amp; Marketing</button>
         </div>
 
         <div class="courses-grid">
 
             <!-- Course 1: Web Development Bootcamp -->
-            <div class="course-card reveal">
+            <div class="course-card reveal" data-track="web">
                 <div class="course-accent"></div>
                 <div class="course-header">
                     <div class="course-icon">
@@ -106,12 +145,12 @@
                         <div class="price-label">Course Fee</div>
                         <div class="price-amount">₹25,000</div>
                     </div>
-                    <a href="contact.html" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="contact.html?type=course&amp;course=Web+Development+Bootcamp" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
 
             <!-- Course 2: Mobile App Development -->
-            <div class="course-card reveal">
+            <div class="course-card reveal" data-track="mobile-cloud">
                 <div class="course-accent"></div>
                 <div class="course-header">
                     <div class="course-icon">
@@ -139,12 +178,12 @@
                         <div class="price-label">Course Fee</div>
                         <div class="price-amount">₹30,000</div>
                     </div>
-                    <a href="contact.html" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="contact.html?type=course&amp;course=Mobile+App+Development" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
 
             <!-- Course 3: Cloud Computing Essentials -->
-            <div class="course-card reveal">
+            <div class="course-card reveal" data-track="mobile-cloud">
                 <div class="course-accent"></div>
                 <div class="course-header">
                     <div class="course-icon">
@@ -172,12 +211,12 @@
                         <div class="price-label">Course Fee</div>
                         <div class="price-amount">₹20,000</div>
                     </div>
-                    <a href="contact.html" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="contact.html?type=course&amp;course=Cloud+Computing+Essentials" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
 
             <!-- Course 4: Digital Marketing Mastery -->
-            <div class="course-card reveal">
+            <div class="course-card reveal" data-track="security-marketing">
                 <div class="course-accent"></div>
                 <div class="course-header">
                     <div class="course-icon">
@@ -205,12 +244,12 @@
                         <div class="price-label">Course Fee</div>
                         <div class="price-amount">₹15,000</div>
                     </div>
-                    <a href="contact.html" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="contact.html?type=course&amp;course=Digital+Marketing+Mastery" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
 
             <!-- Course 5: Cybersecurity Fundamentals -->
-            <div class="course-card reveal">
+            <div class="course-card reveal" data-track="security-marketing">
                 <div class="course-accent"></div>
                 <div class="course-header">
                     <div class="course-icon">
@@ -238,12 +277,12 @@
                         <div class="price-label">Course Fee</div>
                         <div class="price-amount">₹22,000</div>
                     </div>
-                    <a href="contact.html" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="contact.html?type=course&amp;course=Cybersecurity+Fundamentals" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
 
             <!-- Course 6: Full Stack Development -->
-            <div class="course-card reveal">
+            <div class="course-card reveal" data-track="web">
                 <div class="course-accent"></div>
                 <div class="course-header">
                     <div class="course-icon">
@@ -271,7 +310,7 @@
                         <div class="price-label">Course Fee</div>
                         <div class="price-amount">₹40,000</div>
                     </div>
-                    <a href="contact.html" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="contact.html?type=course&amp;course=Full+Stack+Development" class="course-cta">Enroll Now <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
 
@@ -282,14 +321,14 @@
     <section class="enroll-cta">
         <div class="enroll-cta-card">
             <div class="enroll-cta-text">
-                <h2>Not Sure Which Course to Pick?</h2>
-                <p>Talk to our experts and we'll help you choose the right learning path based on your goals, background, and schedule.</p>
+                <h2>Looking for Training + Internship Together?</h2>
+                <p>Explore our structured 3-month Software Development Internship &amp; Training Program or speak with our institute counselors for guidance.</p>
             </div>
             <div class="enroll-cta-actions">
-                <a href="contact.html" class="btn-enroll">
-                    Talk to an Expert <i class="fas fa-arrow-right"></i>
+                <a href="contact.html?type=course" class="btn-enroll">
+                    Book Free Counseling <i class="fas fa-arrow-right"></i>
                 </a>
-                <span class="enroll-note">🎓 Free career counselling session</span>
+                <a href="careers.html" class="enroll-note" style="text-decoration:underline;">Or view our 3-Month Internship Program &rarr;</a>
             </div>
         </div>
     </section>

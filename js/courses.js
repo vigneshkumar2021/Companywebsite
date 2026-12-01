@@ -1,20 +1,28 @@
 /* =========================================
-   ZENVY — COURSES PAGE JS
+   ZENVY SOLUTIONS — COURSES PAGE JS
+   Interactive Course Track Filters
    ========================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
+    const filterButtons = document.querySelectorAll('.courses-filter-bar .filter-btn');
+    const courseCards = document.querySelectorAll('.courses-grid .course-card');
 
-    // ========== COURSE FILTER (optional) ==========
-    // Cards are already visible — no filter needed currently.
+    if (!filterButtons.length || !courseCards.length) return;
 
-    // ========== HOVER SHIMMER ON COURSE CTA BUTTONS ==========
-    document.querySelectorAll('.course-cta').forEach(btn => {
-        btn.addEventListener('mouseenter', () => {
-            btn.style.letterSpacing = '0.5px';
-        });
-        btn.addEventListener('mouseleave', () => {
-            btn.style.letterSpacing = '';
+    filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const track = btn.dataset.filter;
+
+            filterButtons.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            courseCards.forEach((card) => {
+                const match = track === 'all' || card.dataset.track === track;
+                card.classList.toggle('hidden-card', !match);
+                if (match) {
+                    card.classList.add('visible');
+                }
+            });
         });
     });
-
 });

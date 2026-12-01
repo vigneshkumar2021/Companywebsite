@@ -17,8 +17,8 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-    <!-- EmailJS -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <!-- EmailJS v4 -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/global.css" />
@@ -73,10 +73,9 @@
 
             <!-- Left: Info -->
             <div class="contact-info reveal">
-                <h2>Let's Start Your Project</h2>
+                <h2>Connect With ZenvY Solutions</h2>
                 <p>
-                    Whether you have a project in mind, want to enroll in a course, or just want to say hello —
-                    we'd love to hear from you.
+                    Whether you are looking to launch a custom software project, enroll in a career course, or apply for our 3-month internship program — our team will respond within 24 hours.
                 </p>
 
                 <div class="info-cards">
@@ -134,16 +133,22 @@
                             <label for="email">Email Address *</label>
                             <input type="email" id="email" name="email" placeholder="name@example.com" required />
                         </div>
-                        <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                        </div>
-                        <div class="form-group">
-                            <label for="company">Company / Course Name</label>
-                            <input type="text" id="company" name="company" placeholder="Your company or course" />
+                        <div class="form-group full-width">
+                            <label for="inquiryType">Inquiry Type *</label>
+                            <select id="inquiryType" name="inquiryType" required>
+                                <option value="Client IT Project / Software">Client IT Project / Software</option>
+                                <option value="Training Course Enrollment">Training Course Enrollment</option>
+                                <option value="Internship & Training Program">Internship &amp; Training Program</option>
+                                <option value="IT Consulting / General">IT Consulting / General</option>
+                            </select>
                         </div>
                         <div class="form-group full-width">
-                            <label for="message">Project / Course Details *</label>
-                            <textarea id="message" name="message" placeholder="Tell us about your project or course you're interested in..." required></textarea>
+                            <label for="company">Company / Course / College</label>
+                            <input type="text" id="company" name="company" placeholder="Company, course, or college name" />
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Project / Course / Internship Details *</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your project scope, preferred course, or internship inquiry..." required></textarea>
                         </div>
                     </div>
 
