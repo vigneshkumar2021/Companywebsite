@@ -81,8 +81,6 @@ Apply / Inquiry Email: ${HR_EMAIL}
 Website: ${window.location.href}
 
 Regards,
-Vigneshkumar
-CEO & MD
 Zenvy Solutions`;
 
 function showAlert(type, title, message) {

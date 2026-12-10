@@ -693,42 +693,6 @@
     border-left: 3px solid var(--primary);
 }
 
-.leadership-signature {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    padding-top: 1.15rem;
-    border-top: 1px solid var(--border);
-}
-
-.signature-avatar {
-    width: 48px;
-    height: 48px;
-    min-width: 48px;
-    border-radius: 12px;
-    background: var(--gradient-primary);
-    color: var(--white);
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 1rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.signature-name {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 700;
-    font-size: 1.05rem;
-    color: var(--navy);
-}
-
-.signature-role {
-    font-size: 0.85rem;
-    color: var(--gray);
-    font-weight: 500;
-}
-
 /* ========== APPLY & SHARE EMAIL HUB ========== */
 .apply-hub {
     display: grid;
