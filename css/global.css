@@ -431,9 +431,25 @@ img {
     margin-bottom: 3rem;
 }
 
+.footer-brand-heading {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-logo {
+    display: block;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
 .footer-brand h3 {
     font-size: 1.65rem;
-    margin-bottom: 1rem;
+    margin-bottom: 0;
     color: var(--white);
     letter-spacing: -0.3px;
 }
