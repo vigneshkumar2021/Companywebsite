@@ -814,6 +814,7 @@
 .hub-action-card {
     width: 100%;
     text-align: left;
+    text-decoration: none;
     background: rgba(255, 255, 255, 0.07);
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 12px;
