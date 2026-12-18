@@ -1,5 +1,5 @@
 /* =========================================
-   ZENVY SOLUTIONS — CAREERS PAGE JS
+   ZENVY SOLUTIONS — INTERNSHIP PAGE JS
    Email sharing & clipboard copy helpers
    ========================================= */
 
